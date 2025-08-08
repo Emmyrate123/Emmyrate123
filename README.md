@@ -42,9 +42,11 @@ A modern full-stack web application that allows users to sign up for investment 
 ## 🚀 Quick Start
 
 ### Current Environment (Kubernetes/Cloud)
-The application is already running and accessible at:
-- **Frontend**: https://74feca53-dc91-4f49-84ac-ac26bcfd7572.preview.emergentagent.com
+The application is currently running and accessible at:
+- **Preview URL**: https://74feca53-dc91-4f49-84ac-ac26bcfd7572.preview.emergentagent.com
 - **Backend API**: Same URL with `/api` prefix
+
+**Note**: This is a preview environment URL. For production deployment with a custom domain like "www.investmentpro.com", you would need to deploy the application and configure DNS settings through the Emergent platform.
 
 ### Local Development Setup
 
