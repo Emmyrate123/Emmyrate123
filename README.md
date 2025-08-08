@@ -80,6 +80,21 @@ echo "REACT_APP_BACKEND_URL=http://localhost:8001" > .env
 yarn start
 ```
 
+#### Local Development with Custom Domain (Optional)
+If you want to use "www.investmentpro.com" locally for development:
+
+```bash
+# Add to your hosts file (Windows: C:\Windows\System32\drivers\etc\hosts)
+# (Mac/Linux: /etc/hosts)
+127.0.0.1 www.investmentpro.com
+
+# Then update your .env files:
+# Frontend .env:
+REACT_APP_BACKEND_URL=http://www.investmentpro.com:8001
+
+# Access your app at: http://www.investmentpro.com:3000
+```
+
 #### MongoDB Setup
 ```bash
 # Install MongoDB locally (Ubuntu/Debian)
